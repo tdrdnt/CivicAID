@@ -1,0 +1,318 @@
+{
+  "conversations": [
+    {
+      "id": 8,
+      "title": "Accident auto cu fugă de la locul faptei",
+      "owner": "demo",
+      "created_at": "2025-12-07T05:11:31.365018"
+    },
+    {
+      "id": 10,
+      "title": "Accident auto",
+      "owner": "demo",
+      "created_at": "2025-12-07T05:23:58.550083"
+    },
+    {
+      "id": 11,
+      "title": "Locații pentru raportarea accidentului auto",
+      "owner": "demo",
+      "created_at": "2025-12-07T05:26:32.661251"
+    },
+    {
+      "id": 13,
+      "title": "Cerere ANPC",
+      "owner": "demo",
+      "created_at": "2025-12-07T07:09:13.941531"
+    },
+    {
+      "id": 14,
+      "title": "Accident auto cu fugă de la locul faptei",
+      "owner": "Test",
+      "created_at": "2025-12-07T07:24:56.994518"
+    },
+    {
+      "id": 15,
+      "title": "Beneficii pentru pensionari cu pensie mică",
+      "owner": "Test",
+      "created_at": "2025-12-07T07:26:02.569487"
+    },
+    {
+      "id": 16,
+      "title": "Beneficii pentru pensionari cu pensie mică",
+      "owner": "Test",
+      "created_at": "2025-12-07T07:29:16.862386"
+    },
+    {
+      "id": 17,
+      "title": "Beneficii pentru pensionari cu pensie mică",
+      "owner": "Test",
+      "created_at": "2025-12-07T07:32:20.394882"
+    },
+    {
+      "id": 18,
+      "title": "Beneficii pentru pensionari cu pensie mică",
+      "owner": "Test",
+      "created_at": "2025-12-07T07:38:09.224211"
+    },
+    {
+      "id": 21,
+      "title": "Cerere ANPC",
+      "owner": "AndreiKRP",
+      "created_at": "2025-12-07T07:46:28.510268"
+    },
+    {
+      "id": 23,
+      "title": "Drepturi și beneficii pentru pensionari",
+      "owner": "AndreiKRP",
+      "created_at": "2025-12-07T08:53:38.660913"
+    },
+    {
+      "id": 24,
+      "title": "Drepturi pensionari",
+      "owner": "AndreiKRP",
+      "created_at": "2025-12-07T08:55:57.496430"
+    },
+    {
+      "id": 25,
+      "title": "Informații despre pensia de invaliditate",
+      "owner": "demo",
+      "created_at": "2025-12-07T10:49:40.012810"
+    },
+    {
+      "id": 26,
+      "title": "Concediere și opțiuni legale",
+      "owner": "AndreiKRP",
+      "created_at": "2025-12-07T10:59:03.292358"
+    }
+  ],
+  "messages": [
+    {
+      "conversation_id": 8,
+      "role": "user",
+      "content": "am fost intr un accident auto si celaalta persoana implicata a fugit de la locul accidentului. ce sa fac",
+      "timestamp": "2025-12-07T05:11:31.365033"
+    },
+    {
+      "conversation_id": 8,
+      "role": "assistant",
+      "content": "\n======================================================================\n📋 REZUMAT SINTETIZAT\n======================================================================\n\n- Conducătorul unui vehicul implicat într-un accident de circulație este obligat să anunțe imediat poliția și să nu părăsească locul faptei (Codul rutier).\n- Orice persoană implicată sau care are cunoștință de producerea unui accident de circulație în urma căruia a rezultat vătămarea integrității corporale sau a sănătății unei persoane este obligată să anunțe poliția (Codul rutier).\n- Persoanele implicate în accidente de circulație care au rezultat doar în avarierea vehiculelor sunt obligate să se prezinte la unitatea de poliție competentă pe raza căreia s-a produs accidentul în termen de cel mult 24 de ore pentru întocmirea documentelor de constatare (Codul rutier).\n- Conducătorii vehiculelor care încheie o constatare amiabilă de accident sunt exceptați de la obligația de a se prezenta la unitatea de poliție (Codul rutier).\n",
+      "timestamp": "2025-12-07T05:11:31.365033"
+    },
+    {
+      "conversation_id": 8,
+      "role": "user",
+      "content": "unde sa merg pentru asta",
+      "timestamp": "2025-12-07T05:12:04.235879"
+    },
+    {
+      "conversation_id": 8,
+      "role": "assistant",
+      "content": "📍 REZULTATE INSTITUȚII\n\n1. Poliția Rutieră - Direcția Rutieră Sector 1\n   📍 Bd. Lascăr Catargi nr. 21, Sector 1, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n2. Poliția Rutieră - Direcția Rutieră Sector 2\n   📍 Bd. Aviatorilor nr. 44, Sector 2, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n3. Poliția Rutieră - Direcția Rutieră Sector 3\n   📍 Calea Vitan nr. 55-59, Sector 3, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n4. Poliția Rutieră - Direcția Rutieră Sector 4\n   📍 Bd. Timișoara nr. 47, Sector 4, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n5. Poliția Rutieră - Direcția Rutieră Sector 5\n   📍 Str. Mihai Bravu nr. 266, Sector 5, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n6. Poliția Rutieră - Direcția Rutieră Sector 6\n   📍 Bd. Iuliu Maniu nr. 28-30, Sector 6, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n7. Direcția Generală de Poliție Rutieră București\n   📍 Bd. Lascăr Catargi nr. 21, Sector 1, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00",
+      "timestamp": "2025-12-07T05:12:04.235879"
+    },
+    {
+      "conversation_id": 10,
+      "role": "user",
+      "content": "am avut un accident de masina",
+      "timestamp": "2025-12-07T05:23:58.550093"
+    },
+    {
+      "conversation_id": 10,
+      "role": "assistant",
+      "content": "- În caz de accident de mașină, conducătorul autovehiculului trebuie să anunțe imediat poliția pentru întocmirea documentelor de constatare.\n- Persoanele care au asigurare facultativă pot fi despăgubite fără a se prezenta la unitatea de poliție.\n- Repararea vehiculelor avariate se face pe baza documentului de constatare eliberat de poliție sau de societățile de asigurări.\n- ARTICOLUL 2223 din Codul civil prevede că asigurătorul se obligă să plătească despăgubiri pentru prejudiciile cauzate terțelor persoane.\n- Drepturile terțelor persoane păgubite se exercită împotriva celor răspunzători de producerea pagubei, conform ARTICOLUL 2224.\n- ARTICOLUL 2225 stabilește modalitățile de determinare a despăgubirii.",
+      "timestamp": "2025-12-07T05:23:58.550093"
+    },
+    {
+      "conversation_id": 11,
+      "role": "user",
+      "content": "unde pot sa merg daca am facut un accident cu masina",
+      "timestamp": "2025-12-07T05:26:32.661261"
+    },
+    {
+      "conversation_id": 11,
+      "role": "assistant",
+      "content": "📍 REZULTATE INSTITUȚII\n\n1. Poliția Rutieră - Direcția Rutieră Sector 1\n   📍 Bd. Lascăr Catargi nr. 21, Sector 1, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n2. Poliția Rutieră - Direcția Rutieră Sector 2\n   📍 Bd. Aviatorilor nr. 44, Sector 2, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n3. Poliția Rutieră - Direcția Rutieră Sector 3\n   📍 Calea Vitan nr. 55-59, Sector 3, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n4. Poliția Rutieră - Direcția Rutieră Sector 4\n   📍 Bd. Timișoara nr. 47, Sector 4, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n5. Poliția Rutieră - Direcția Rutieră Sector 5\n   📍 Str. Mihai Bravu nr. 266, Sector 5, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n6. Poliția Rutieră - Direcția Rutieră Sector 6\n   📍 Bd. Iuliu Maniu nr. 28-30, Sector 6, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n7. Direcția Generală de Poliție Rutieră București\n   📍 Bd. Lascăr Catargi nr. 21, Sector 1, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00",
+      "timestamp": "2025-12-07T05:26:32.661261"
+    },
+    {
+      "conversation_id": 13,
+      "role": "user",
+      "content": "am nevoie de o cerere la ANPC",
+      "timestamp": "2025-12-07T07:09:13.941540"
+    },
+    {
+      "conversation_id": 13,
+      "role": "assistant",
+      "content": "📧 Pentru a genera și trimite cererea ANPC prin email, am nevoie de următoarele informații:\n\n**🔴 OBLIGATORIU:**\n\n- **Email-ul dvs. (expeditor)** - adresa de email de la care se va trimite cererea\n- **Email-ul instituției ANPC (destinatar)** - adresa de email către care se trimite cererea (ex: contact@anpc.ro)\n\n**📋 Informații personale:**\n\n- Nume și prenume complet\n- Adresa completă (strada, număr, localitate, județ)\n- Seria și numărul buletinului de identitate (opțional, dar recomandat)\n- Număr de telefon (opțional)\n\n**📝 Detalii despre cerere:**\n\n- Ce informații sau acțiuni solicitați de la ANPC?\n- Există o situație specifică pe care doriți să o menționați în cerere?\n- Aveți întrebări specifice sau documente pe care doriți să le solicitați?\n\n**💡 Exemplu de răspuns:**\n\n```\nNume: Ion Popescu\nAdresă: Str. Exemplu nr. 10, București, Sector 1\nEmail meu: ion.popescu@example.com\nEmail instituție ANPC: contact@anpc.ro\nTelefon: 0712345678\nBuletin: RO123456\nVreau să întreb despre procedura de returnare a produselor defecte după 15 zile.\n```\n\nVă rog să furnizați toate aceste informații într-un singur mesaj pentru a putea genera și trimite cererea completă.",
+      "timestamp": "2025-12-07T07:09:13.941540"
+    },
+    {
+      "conversation_id": 13,
+      "role": "user",
+      "content": "Nume: Ion Popescu\nAdresă: Str. Exemplu nr. 10, București, Sector 1\nEmail meu: andrei.krp@gmail.com\nEmail instituție ANPC: darie.vlad@icloud.com\nTelefon: 0712345678\nBuletin: RO123456\nVreau să întreb despre procedura de returnare a produselor defecte după 15 zile.",
+      "timestamp": "2025-12-07T07:12:07.808543"
+    },
+    {
+      "conversation_id": 13,
+      "role": "assistant",
+      "content": "✅ Cererea ANPC a fost trimisă cu succes!\n\n📧 De la: andrei.krp@gmail.com\n📧 Către: darie.vlad@icloud.com",
+      "timestamp": "2025-12-07T07:12:07.808543"
+    },
+    {
+      "conversation_id": 14,
+      "role": "user",
+      "content": "am avut un accident cu masina si soferul din cealalta masina a fugit de la locul accidentului. ce sa fac",
+      "timestamp": "2025-12-07T07:24:56.994528"
+    },
+    {
+      "conversation_id": 14,
+      "role": "assistant",
+      "content": "- Conducătorul unui vehicul implicat într-un accident de circulație este obligat să nu părăsească locul faptei și să anunțe imediat poliția (ARTICOLUL 343).\n- Dacă victima părăsește locul faptei, conducătorul vehiculului trebuie să anunțe imediat evenimentul la cea mai apropiată unitate de poliție (ARTICOLUL 343).\n- Persoanele implicate în accidente de circulație care au rezultat în vătămarea integrității corporale sau a sănătății sunt obligate să anunțe poliția și să nu modifice sau să șteargă urmele accidentului (ARTICOLUL 343).",
+      "timestamp": "2025-12-07T07:24:56.994528"
+    },
+    {
+      "conversation_id": 14,
+      "role": "user",
+      "content": "unde pot sa ma duc sa anunt politia",
+      "timestamp": "2025-12-07T07:25:22.780904"
+    },
+    {
+      "conversation_id": 14,
+      "role": "assistant",
+      "content": "📍 REZULTATE INSTITUȚII\n\n1. Poliția Rutieră - Direcția Rutieră Sector 1\n   📍 Bd. Lascăr Catargi nr. 21, Sector 1, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n2. Poliția Rutieră - Direcția Rutieră Sector 2\n   📍 Bd. Aviatorilor nr. 44, Sector 2, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n3. Poliția Rutieră - Direcția Rutieră Sector 3\n   📍 Calea Vitan nr. 55-59, Sector 3, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n4. Poliția Rutieră - Direcția Rutieră Sector 4\n   📍 Bd. Timișoara nr. 47, Sector 4, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n5. Poliția Rutieră - Direcția Rutieră Sector 5\n   📍 Str. Mihai Bravu nr. 266, Sector 5, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n6. Poliția Rutieră - Direcția Rutieră Sector 6\n   📍 Bd. Iuliu Maniu nr. 28-30, Sector 6, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00\n\n7. Direcția Generală de Poliție Rutieră București\n   📍 Bd. Lascăr Catargi nr. 21, Sector 1, București\n   🕐 Luni-Vineri 08:00-20:00, Sâmbătă 08:00-14:00",
+      "timestamp": "2025-12-07T07:25:22.780904"
+    },
+    {
+      "conversation_id": 15,
+      "role": "user",
+      "content": "sunt un pensionar cu pensie de 1400 de lei. de ce pot beneficia?",
+      "timestamp": "2025-12-07T07:26:02.569504"
+    },
+    {
+      "conversation_id": 15,
+      "role": "assistant",
+      "content": "❌ Nu mai am informații relevante pentru această întrebare. Te rog să reformulezi întrebarea sau să oferi mai multe detalii.",
+      "timestamp": "2025-12-07T07:26:02.569504"
+    },
+    {
+      "conversation_id": 16,
+      "role": "user",
+      "content": "sunt un pensionar cu pensie de 1400 de lei. de ce pot beneficia?",
+      "timestamp": "2025-12-07T07:29:16.862394"
+    },
+    {
+      "conversation_id": 16,
+      "role": "assistant",
+      "content": "❌ Nu mai am informații relevante pentru această întrebare. Te rog să reformulezi întrebarea sau să oferi mai multe detalii.",
+      "timestamp": "2025-12-07T07:29:16.862394"
+    },
+    {
+      "conversation_id": 17,
+      "role": "user",
+      "content": "sunt un pensionar cu pensie de 1400 de lei. de ce pot beneficia?",
+      "timestamp": "2025-12-07T07:32:20.394891"
+    },
+    {
+      "conversation_id": 17,
+      "role": "assistant",
+      "content": "❌ Nu mai am informații relevante pentru această întrebare. Te rog să reformulezi întrebarea sau să oferi mai multe detalii.",
+      "timestamp": "2025-12-07T07:32:20.394891"
+    },
+    {
+      "conversation_id": 18,
+      "role": "user",
+      "content": "sunt un pensionar cu pensie de 1400 de lei. de ce pot beneficia?",
+      "timestamp": "2025-12-07T07:38:09.224220"
+    },
+    {
+      "conversation_id": 18,
+      "role": "assistant",
+      "content": "❌ Nu mai am informații relevante pentru această întrebare. Te rog să reformulezi întrebarea sau să oferi mai multe detalii.",
+      "timestamp": "2025-12-07T07:38:09.224220"
+    },
+    {
+      "conversation_id": 21,
+      "role": "user",
+      "content": "am nevoie de o cerere la ANPC",
+      "timestamp": "2025-12-07T07:46:28.510278"
+    },
+    {
+      "conversation_id": 21,
+      "role": "assistant",
+      "content": "📧 Pentru a genera și trimite cererea ANPC prin email, am nevoie de următoarele informații:\n\n**🔴 OBLIGATORIU:**\n\n- **Email-ul dvs. (expeditor)** - adresa de email de la care se va trimite cererea\n- **Email-ul instituției ANPC (destinatar)** - adresa de email către care se trimite cererea (ex: contact@anpc.ro)\n\n**📋 Informații personale:**\n\n- Nume și prenume complet\n- Adresa completă (strada, număr, localitate, județ)\n- Seria și numărul buletinului de identitate (opțional, dar recomandat)\n- Număr de telefon (opțional)\n\n**📝 Detalii despre cerere:**\n\n- Ce informații sau acțiuni solicitați de la ANPC?\n- Există o situație specifică pe care doriți să o menționați în cerere?\n- Aveți întrebări specifice sau documente pe care doriți să le solicitați?\n\n**💡 Exemplu de răspuns:**\n\n```\nNume: Ion Popescu\nAdresă: Str. Exemplu nr. 10, București, Sector 1\nEmail meu: ion.popescu@example.com\nEmail instituție ANPC: contact@anpc.ro\nTelefon: 0712345678\nBuletin: RO123456\nVreau să întreb despre procedura de returnare a produselor defecte după 15 zile.\n```\n\nVă rog să furnizați toate aceste informații într-un singur mesaj pentru a putea genera și trimite cererea completă.",
+      "timestamp": "2025-12-07T07:46:28.510278"
+    },
+    {
+      "conversation_id": 21,
+      "role": "user",
+      "content": "Nume: Ion Popescu\nAdresă: Str. Exemplu nr. 10, București, Sector 1\nEmail meu: andrei.krp@gmail.com\nEmail instituție ANPC: darie.vlad@icloud.com\nTelefon: 0712345678\nBuletin: RO123456\nVreau să întreb despre procedura de returnare a produselor defecte după 15 zile.",
+      "timestamp": "2025-12-07T07:47:10.478076"
+    },
+    {
+      "conversation_id": 21,
+      "role": "assistant",
+      "content": "✅ Cererea ANPC a fost trimisă cu succes!\n\n📧 De la: andrei.krp@gmail.com\n📧 Către: darie.vlad@icloud.com",
+      "timestamp": "2025-12-07T07:47:10.478076"
+    },
+    {
+      "conversation_id": 23,
+      "role": "user",
+      "content": "ce drepturi am ca pensionar?",
+      "timestamp": "2025-12-07T08:53:38.660926"
+    },
+    {
+      "conversation_id": 23,
+      "role": "assistant",
+      "content": "Ca pensionar, ai dreptul de a primi o pensie și de a accesa sistemul public de asigurări sociale, conform Legii nr. 305/2022. Statul se angajează să asigure aceste drepturi, indiferent de starea de sănătate sau capacitatea de muncă. De asemenea, pensia de invaliditate este reglementată prin Legea nr. 263/2010, care stipulează că aceasta se acordă în funcție de situații imprevizibile intervenite în perioada asigurată.",
+      "timestamp": "2025-12-07T08:53:38.660926"
+    },
+    {
+      "conversation_id": 24,
+      "role": "user",
+      "content": "ce drepturi am ca pensionar?",
+      "timestamp": "2025-12-07T08:55:57.496441"
+    },
+    {
+      "conversation_id": 24,
+      "role": "assistant",
+      "content": "- Drepturile de pensie se stabilesc prin deducerea din câştigul salarial mediu brut a contribuţiilor sociale obligatorii și a impozitului pe venit.\n- Pensia se impozitează în funcție de perioada pentru care este plătită, iar impozitul se calculează pe baza pensiei aferente fiecărei luni.\n- Veniturile din pensiile de urmaș se individualizează și se impozitează conform drepturilor cuvenite fiecărui urmaș.\n- Venitul impozabil lunar din pensii se stabilește prin deducerea unei sume neimpozabile lunare din venitul din pensie.\n- Persoanele care realizează venituri din pensii pot efectua plăți pentru contribuția de asigurări sociale de sănătate până la împlinirea termenului de plată.\n- Se pot acorda bonificații de până la 10% din contribuția de asigurări sociale de sănătate, stabilite prin legea anuală a bugetului de stat.",
+      "timestamp": "2025-12-07T08:55:57.496441"
+    },
+    {
+      "conversation_id": 23,
+      "role": "user",
+      "content": "Unde pot sa depun dosarul?",
+      "timestamp": "2025-12-07T09:26:18.239130"
+    },
+    {
+      "conversation_id": 23,
+      "role": "assistant",
+      "content": "📍 REZULTATE INSTITUȚII\n\n1. Oficiul Național pentru Persoane cu Dizabilități Sector 1\n   📍 Str. Amzei nr. 10, Sector 1, București\n   🕐 Luni-Vineri 08:00-16:00",
+      "timestamp": "2025-12-07T09:26:18.239130"
+    },
+    {
+      "conversation_id": 25,
+      "role": "user",
+      "content": "Ce este pensia de invaliditate",
+      "timestamp": "2025-12-07T10:49:40.012821"
+    },
+    {
+      "conversation_id": 25,
+      "role": "assistant",
+      "content": "- Pensia de invaliditate este un tip de indemnizație acordată persoanelor care au suferit o incapacitate de muncă din cauza unei boli sau accident.\n- Indemnizațiile de asigurări sociale de sănătate sunt reglementate prin Ordonanța de urgență a Guvernului nr. 158/2005, aprobată cu modificări prin Legea nr. 399/2006.\n- Veniturile din pensii, inclusiv cele din pensia de invaliditate, sunt supuse impozitării conform reglementărilor legale în vigoare.\n- ARTICOLUL 154, alin. (1), litera h) din Codul fiscal prevede că persoanele fizice care au calitatea de pensionari beneficiază de anumite scutiri fiscale pentru veniturile din pensii de până la suma de 4.000 lei lunar inclusiv.",
+      "timestamp": "2025-12-07T10:49:40.012821"
+    },
+    {
+      "conversation_id": 26,
+      "role": "user",
+      "content": "Seful meu m a concediat. Ce pot sa fac in legatura cu asta?",
+      "timestamp": "2025-12-07T10:59:03.292368"
+    },
+    {
+      "conversation_id": 26,
+      "role": "assistant",
+      "content": "- În cazul concedierii, angajatul poate beneficia de plăți compensatorii, conform contractului colectiv sau individual de muncă.\n- ARTICOLUL 42 din Constituția României garantează dreptul la negocieri colective în materie de muncă și caracterul obligatoriu al convențiilor colective.\n- ARTICOLUL 43 din Constituția României stipulează dreptul la grevă.",
+      "timestamp": "2025-12-07T10:59:03.292368"
+    }
+  ]
+}
